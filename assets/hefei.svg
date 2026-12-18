@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" role="img" aria-label="合肥天鹅湖与城市天际线插画">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#5db0b4"/><stop offset=".52" stop-color="#fad6a0"/><stop offset="1" stop-color="#ffb576"/></linearGradient>
+  <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#f4c590"/><stop offset=".47" stop-color="#80b8af"/><stop offset="1" stop-color="#176776"/></linearGradient>
+  <linearGradient id="tower"><stop stop-color="#53959a"/><stop offset="1" stop-color="#15525d"/></linearGradient>
+  <linearGradient id="roof" x2=".7" y2=".95"><stop stop-color="#f8d6a5"/><stop offset="1" stop-color="#7bb3af"/></linearGradient>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="7" height="9"><path d="M1 2h5" stroke="#f9d99c" stroke-width="2.5" opacity=".53"/></pattern>
+  <path id="back" d="M350 290v-90h70v-38h31v64h50v-52h35v-32h36v72h31v-29h41v41h30v-27h61v-63h21v-16h29v103h34v-71h34v-15h30v78h29v-35h60v32h44v-50h39v53h52v-38h34v-17h40v-33h43v60h34v-21h31v-36h34v56h65v-39h26v-14h50v120H350Z"/>
+  <path id="front" d="M380 286v-74h60v21h59v-52h40v17h25v67h63V148h51v98h35v-33h35v18h42v-59h41v36h29v-19h44v-27h53v39h32v-94l49-28v142h24v-69h34v56h41v-48h27v-20h31v61h23v-94l29-14 22 7v112h32v-70h34v-24h28v101h21v-58h54v31h65v101Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v480H0z"/>
+<circle cx="900" cy="137" r="55" fill="#fff7d0"/>
+<g fill="none" stroke="#fff5df" stroke-width="3" opacity=".54">
+  <path d="M582 105h245m-187-8h138m213 32h128m198-44h143m-125 10h68"/>
+</g>
+<use href="#back" fill="#729b9b" opacity=".62"/>
+<use href="#front" fill="url(#tower)"/><use href="#front" fill="url(#grid)"/>
+<path d="M989 107l49-28v142h-11V100l-38 23zm228-7 21-10 8 3v109h-9V102z" fill="#194854"/>
+<path d="M1021 249Q1116 146 1223 187q-35 13-57 48l-10 17z" fill="url(#roof)"/>
+<path d="M1047 243q79-61 152-51-38 19-46 56z" fill="#236571"/>
+<path d="M966 259q125-32 196-27l36 24Z" fill="#fff0bc"/>
+<path d="M1020 256q137-8 191-27t108 26l-170 15z" fill="url(#roof)"/>
+<path d="M0 251Q300 209 600 255t395 10q230-7 445-8v72H0Z" fill="#163f4b"/>
+<path fill="url(#lake)" d="M0 286h1440v194H0z"/>
+<use href="#front" transform="translate(0 519) scale(1 -.80)" fill="#1c5562" opacity=".22"/>
+<path d="M859 290h82l-31 9h38l-20 7h-64l42 8-14 12h69l-58 10 56 7H842l22-11-20-16 24-6z" fill="#ffdf9b" opacity=".8"/>
+<path d="M607 355h197m-92 27h140m-25-20h107m22-26h240m-46 51h203m-360-19h194M654 411h583m-522 12h332" fill="none" stroke="#d2d8b7" stroke-width="2.5" opacity=".62"/>
+<g fill="none" stroke="#245763" stroke-width="3" stroke-linecap="round"><path d="M781 91q12-1 21 8 3-11 18-16m-80 41q8-1 13 5 4-8 16-12"/></g>
+<path d="M1440 272q-96 7-118 44t-73 42l-22 25-96 28-110 69h419Z" fill="#134653"/>
+</svg>

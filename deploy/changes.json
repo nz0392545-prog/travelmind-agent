@@ -1,0 +1,102 @@
+{
+  "OPTIMIZATION.md": {
+    "old": "a88d5395dab78420cd86966874d7e2400f61c45d48aea9d213aaa208a04d9eed",
+    "new": "e761d51bdc362080e0762e407695682d83d82f1dc233781a329da38c8f786b31"
+  },
+  "PILOT.md": {
+    "old": "c475e60257d24641328f90607f8ccaed72cb617420150ad7304ca442dca70190",
+    "new": "b845e2c867ab86f7a36cac531e419ff494606407820d588b65758549feff6535"
+  },
+  "README.md": {
+    "old": "8aef0c918dc1b5f05f6d203ebc9d12cb41cdbb2e479b8156052c18422d7fbf3c",
+    "new": "6229c3b10809de74f64fa92f5198e2be483687b9f5d5163f5925641d35b78fc2"
+  },
+  "RESULTS.md": {
+    "old": null,
+    "new": "b0eb2b79c6ed8ec9b9869c0b6b74937fcc75dee870598a1d91b413a2cb700d63"
+  },
+  "UPGRADE.md": {
+    "old": null,
+    "new": "8de4a6378f866b3a82bf5ab524365005a25fcc42f4abadf32c662a532b1bb4d1"
+  },
+  "agents/planner.py": {
+    "old": "40121883c906eecd188dd0d8bc6878204e95f02b8f0f52870864a60fa57b640f",
+    "new": "142ccfb2042de9ca5170b0db94ef04388d400788cf6197829de6dacebe8219b4"
+  },
+  "agents/specialist.py": {
+    "old": "8fcdf186e36a11e1f141379726928ec527d63bcc5c98d5fc8e5d1d950efc91fe",
+    "new": "1db55641f8fa0d8491e4c8dff16cf1298af32d61d73537910ebc538f12fea3bb"
+  },
+  "amap_limits.py": {
+    "old": "1f3e92dd91a530d3b9fe65d844a88326e217cd42efd5053cb812adeddb160495",
+    "new": "fabb8dac3689af93a5a3b3b767acd41fc4beb0282a9e2114e31622ecaa58554b"
+  },
+  "app.py": {
+    "old": "2fffa3f12b5426f6c7d2a147dd613851f8f33ae15d77725f01e6bcc4f96887d2",
+    "new": "282eb5f142af88cdf56b9ef6eae39727d925b726f3e3656267978a625f094d65"
+  },
+  "check_amap.py": {
+    "old": "686ccd1ec07473be82873e0ab7308b35408085905f40b5dec70019e783ae2266",
+    "new": "95a6a36bc9453198bd6da6954ee95b7ea4d975b389d68337fdb1e2bcf7cc9e2a"
+  },
+  "deploy/health.py": {
+    "old": null,
+    "new": "ffcc614442ff21a60182edda5e42a240b805957e24d4a59d648d9551e2121b4b"
+  },
+  "deploy/prepare_https.py": {
+    "old": null,
+    "new": "df4daadfefc987ff885340d501b94d6da4503709b060040c5f3c0c2158019077"
+  },
+  "deploy/travelmind.service": {
+    "old": "4a956c923833b7969ac6926e71482a8da5dc5c13d172413028d69debbe4ff768",
+    "new": "6200afcd2e35261a2bb05cebbc3668de7495c63c9a51fc08375062a414cefb97"
+  },
+  "deploy/upgrade.py": {
+    "old": null,
+    "new": "d83e70258bd9191ae30e0412ac61bdce86f850d2d9651bc736107271e56d9e82"
+  },
+  "evaluate.py": {
+    "old": null,
+    "new": "3d11258afcbf171a1c157121ab03af94b60d9154416d75e8cc8403beaab12862"
+  },
+  "export_plan.py": {
+    "old": "b9ad972ae16819fccc0010f01257c7117f72ad88ed74574241be4cad169936e9",
+    "new": "66e75c7c38f53fec9cb84c4247cc595057404014e90f0d8a27980f23129b34c9"
+  },
+  "mcp_client.py": {
+    "old": "e7680142578f07b2cc0b32602a9cc09ff2444416bd71bb8e48b0671459940f76",
+    "new": "fb2c7cc9236710e167d135e3a3dbb9c0ac88b1e3d2af54148f11b0f7c43c3eb3"
+  },
+  "prompts.py": {
+    "old": "59d8b5294cebb9c9a5e58d5d3fb9f7fde266658638e7a3cfd7977abd837c90ef",
+    "new": "f862da2345911bb842d2da688b922ba2e6964df28d61c49428b00f745340abad"
+  },
+  "render.py": {
+    "old": "2936695102a7b00928abd3c6c6439d98c575e77cf9f9e79d19670c09c76f9cb5",
+    "new": "7d2b331d1872cd3c81c5f623451087393e57b58c211445f559236bae3f2455c5"
+  },
+  "schedule.py": {
+    "old": "fad67ccd2dad8b451c5f3ee515208754f17a0aab41274b9117fe4e549e0532b0",
+    "new": "2ba7e7ee2f6249b2d12ed06a48bb7c74c47436132c26b405416edf47427fcc0e"
+  },
+  "service.py": {
+    "old": "1084d7993149e2525be7be545ffdfac7c0a9e33a6302f1e96a81bca6153bd033",
+    "new": "5c43eb995ba7aab95f174eaef9d4d202c4bf8a0fbb9092fa992369b8d0df26c8"
+  },
+  "telemetry.py": {
+    "old": "e0a2e245394d06b07bf74458336cc43bb34ae602d482802f059b92b93f886d66",
+    "new": "0ca24d6fa6d1fc4fbc7814d535b184df3f242fbed8093e639b443bc3866f0949"
+  },
+  "test_deploy.py": {
+    "old": null,
+    "new": "df692a91023535bbe24d93fdc177169bd75ee9b03402c87c91dabe1dc8bc55a6"
+  },
+  "test_upgrade.py": {
+    "old": null,
+    "new": "63f8ea8007b86ff0bfe1a97e79b849417e4c78f665847fcb2ed1dee138d62fac"
+  },
+  "travel_weather.py": {
+    "old": null,
+    "new": "b50b65fefc49933e6699520bb69fb9c78b8903e20a72bf4346266afa9ed2990e"
+  }
+}

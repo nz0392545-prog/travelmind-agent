@@ -1,0 +1,41 @@
+[Unit]
+Description=TravelMind invitation-only pilot
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=4
+
+[Service]
+User=travelmind
+Group=travelmind
+WorkingDirectory=/opt/travelmind
+Environment=HOME=/opt/travelmind/.runtime
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUTF8=1
+Environment=TRAVELMIND_HOST=127.0.0.1
+Environment=TRAVELMIND_PORT=18501
+UMask=0077
+ExecStartPre=/opt/travelmind/.venv/bin/python preflight.py --server
+ExecStart=/opt/travelmind/.venv/bin/python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.enableCORS=true --server.enableXsrfProtection=true --server.enableStaticServing=false --server.headless=true --browser.serverAddress=${TRAVELMIND_HOST} --browser.serverPort=${TRAVELMIND_PORT}
+ExecStartPost=/opt/travelmind/.venv/bin/python deploy/health.py
+TimeoutStartSec=60
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=135
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/travelmind/.runtime
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+CapabilityBoundingSet=
+TasksMax=160
+MemoryMax=1536M
+
+[Install]
+WantedBy=multi-user.target
