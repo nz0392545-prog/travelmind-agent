@@ -1,0 +1,6 @@
+streamlit>=1.50,<2
+langchain-mcp-adapters>=0.2.2,<0.3
+python-dotenv>=1.1,<2
+mcp>=1.20,<2
+httpx>=0.28,<1
+langsmith>=0.4,<1
